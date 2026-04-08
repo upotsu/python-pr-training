@@ -1,4 +1,6 @@
-def greet(name):
+def greet(name=None):
+    if not name:
+        return "Hello, Guest!"
     return f"Hello, {name}!"
 
 
