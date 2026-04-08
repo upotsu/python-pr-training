@@ -11,3 +11,7 @@ def test_greet_none():
 
 def test_greet_empty():
     assert greet("") == "Hello, Guest!"
+
+
+def test_greet_blank():
+    assert greet("   ") == "Hello, Guest!"t!"
